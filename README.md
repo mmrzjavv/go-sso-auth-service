@@ -82,8 +82,8 @@ The async pattern is implemented via the `runAsync()` helper function in `auth_h
 ### 1. Clone and Setup
 
 ```bash
-git clone <repository-url>
-cd SSO
+git clone https://github.com/mmrzjavv/go-sso-auth-service.git
+cd go-sso-auth-service
 ```
 
 ### 2. Configure Environment
@@ -507,4 +507,4 @@ If you need guaranteed delivery or error handling, consider implementing a prope
 
 ## License
 
-[Your License Here]
+No license has been specified for this repository yet.
